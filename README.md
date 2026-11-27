@@ -1,6 +1,6 @@
 # 8-Bit CPU (Verilog / EDA Playground)
 
-A custom 8-bit CPU implemented in Verilog and simulated using [EDA Playground]([https://www.edaplayground.com/x/erAN]). Built as a summer hardware design project inspired by the architecture principles from [Nand2Tetris](https://nand2tetris.org).
+A custom 8-bit CPU implemented in Verilog and simulated using [EDA Playground](https://www.edaplayground.com/x/erAN). Built as a summer hardware design project inspired by the architecture principles from [Nand2Tetris](https://nand2tetris.org).
 
 ## Architecture & Repository Structure
 
